@@ -9,7 +9,7 @@
 set -euo pipefail
 
 # renovate: datasource=github-releases depName=projectdiscovery/nuclei-templates
-version="${NUCLEI_TEMPLATES_VERSION:-v10.5.2}"
+version="${NUCLEI_TEMPLATES_VERSION:-v10.5.4}"
 
 cd "$(dirname "$0")/.."
 
